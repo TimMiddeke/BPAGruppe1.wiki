@@ -20,7 +20,6 @@
 ### [Tool-Stack](https://github.com/)
 ### [Prozessdiagramme](https://github.com/)
 ### [UML-Diagramme](https://github.com/)
-### [Anwendungsfalldiagramme](https://github.com/)
 ### [Mockups](https://github.com/)
 
 # Projektpräsentation
