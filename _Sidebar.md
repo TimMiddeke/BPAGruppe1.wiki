@@ -4,7 +4,6 @@
 
 # Projektakte
 ### [Trello](https://trello.com/b/aoQn1cLg/bpagruppe1)
-### [Aufgabenstrukturplan](https://github.com/)
 ### [Testdaten](https://github.com/)
 
 # Vorgehensmodell (Agil)
