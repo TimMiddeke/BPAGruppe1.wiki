@@ -3,14 +3,8 @@
 ### [Home](https://github.com/)
 
 # Projektakte
-### [Projektauftrag](https://github.com/)
-### [Aufgabenplanung](https://github.com/)
-### [Zeitplanung](https://github.com/)
-### [Ressourcenplanung](https://github.com/)
-### [Rollen](https://github.com/)
+### [Trello](https://github.com/)
 ### [Aufgabenstrukturplan](https://github.com/)
-### [Kostenreporting](https://github.com/)
-### [Risikoreporting](https://github.com/)
 ### [Testdaten](https://github.com/)
 
 # Vorgehensmodell (Agil)
@@ -22,9 +16,7 @@
 
 # Projektdokumentation
 
-### [Architektur](https://github.com/)
 ### [Tool-Stack](https://github.com/)
-### [User-Stories](https://github.com/)
 ### [Prozessdiagramme](https://github.com/)
 ### [UML-Diagramme](https://github.com/)
 ### [Anwendungsfalldiagramme](https://github.com/)
