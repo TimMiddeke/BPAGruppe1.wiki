@@ -14,7 +14,7 @@
 ### [Testdaten](https://github.com/)
 
 # Vorgehensmodell (Agil)
-### [Phasen] (https://github.com/)
+### [Phasen](https://github.com/)
 ### [Scrum-Rollen](https://github.com/)
 ### [Product-Backlog](https://github.com/)
 ### [Sprintplanung (Anzahl, Sprint-Backlog)](https://github.com/)
