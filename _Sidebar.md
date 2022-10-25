@@ -3,7 +3,7 @@
 ### [Home](https://github.com/)
 
 # Projektakte
-### [Trello](https://github.com/)
+### [Trello](https://trello.com/b/aoQn1cLg/bpagruppe1)
 ### [Aufgabenstrukturplan](https://github.com/)
 ### [Testdaten](https://github.com/)
 
@@ -16,6 +16,7 @@
 
 # Projektdokumentation
 
+### [Projektlogbuch](https://docs.google.com/document/d/1Upqa8NqZZFXZ-q-6punXB8DBEdiwn2Rgdz_UuUbIvG0/edit)
 ### [Tool-Stack](https://github.com/)
 ### [Prozessdiagramme](https://github.com/)
 ### [UML-Diagramme](https://github.com/)
