@@ -7,7 +7,6 @@
 ### [Testdaten](https://github.com/)
 
 # Vorgehensmodell
-### [Phasen](https://github.com/)
 ### [Scrum-Rollen](https://github.com/)
 ### [Product-Backlog](https://github.com/)
 ### [Sprintplanung (Anzahl, Sprint-Backlog)](https://github.com/)
