@@ -6,7 +6,7 @@
 ### [Trello](https://trello.com/b/aoQn1cLg/bpagruppe1)
 ### [Testdaten](https://github.com/)
 
-# Vorgehensmodell (Agil)
+# Vorgehensmodell
 ### [Phasen](https://github.com/)
 ### [Scrum-Rollen](https://github.com/)
 ### [Product-Backlog](https://github.com/)
