@@ -1,6 +1,6 @@
 # Wiki
 
-### [Home](https://github.com/)
+### [Home](https://github.com/TimMiddeke/BPAGruppe1/wiki)
 
 # Projektakte
 ### [Trello](https://trello.com/b/aoQn1cLg/bpagruppe1)
