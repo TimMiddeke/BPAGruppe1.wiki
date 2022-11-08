@@ -15,7 +15,7 @@
 # Projektdokumentation
 
 ### [Projektlogbuch](https://docs.google.com/document/d/1Upqa8NqZZFXZ-q-6punXB8DBEdiwn2Rgdz_UuUbIvG0/edit)
-### [Projektskizze](https://github.com/TimMiddeke/BPAGruppe1/blob/main/Projektskizze.pdf)
+### [Projektskizze](https://github.com/TimMiddeke/BPAGruppe1/wiki/Scrum-Rollen)
 ### [Tool-Stack](https://github.com/)
 ### [Prozessdiagramme](https://github.com/)
 ### [UML-Diagramme](https://github.com/)
