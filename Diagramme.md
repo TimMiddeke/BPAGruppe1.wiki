@@ -9,7 +9,7 @@ Signavio Link:<br>
 
 PDF:<br>
 [B1: Kfz reservieren](https://academic.signavio.com/p/editor?id=fc558a28a2104acba1b6e33adcb5cf91) 
-Kunde wird sich anmelden um den Mietvorgang zu starten, er wird in einem Happy Path ein auto reservieren, die vorhanden ist, danach wird er eine Email bekommen, dass das Auto von type x in einer Zeitraum reserviert wurde.
+Kunde wird sich anmelden um den Mietvorgang zu starten, er wird in einem Happy Path ein auto reservieren, die vorhanden ist, danach wird er eine Email bekommen, dass das Auto von type x in einer Zeitraum reserviert wurde.<br>
 [B2: Kfz-Mietvertrag abschließen](https://github.com/som-ould/rentalCar/files/8585018/B2.BPMN.pdf)<br>
 [B3: Kfz zurücknehmen](https://github.com/som-ould/rentalCar/files/8589486/B3.Kfz.zurucknehmen.BPMN.pdf)<br>
 Der Kunde gibt den Mietvertrag bei einem Abgabestationsmitarbeiter ab. Dieser nimmt ihn an und lässt ihn sich vom System anzeigen. Er überprüft den Vertrag und das Dateisystem erstellt ein Rücknahmeprotokoll. In diesem trägt der Mitarbeiter die nutzungsrelevanten Daten ein und druckt anschließend das Protokoll als PDF aus und  händigt es dem Kunden aus.<br>
