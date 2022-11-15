@@ -19,7 +19,7 @@
 ### [Tool-Stack](https://github.com/TimMiddeke/BPAGruppe1/wiki/Tool-Stack)
 ### [Prozessdiagramme](https://github.com/TimMiddeke/BPAGruppe1/wiki/Diagramme)
 ### [UML-Diagramme](https://github.com/TimMiddeke/BPAGruppe1/wiki/UML-Diagramme)
-### [Mockups](https://github.com/)
+### [Mockups](https://github.com/TimMiddeke/BPAGruppe1/wiki/Mockups)
 
 # Projektpräsentation
 ### [Präsentation](https://github.com/)
