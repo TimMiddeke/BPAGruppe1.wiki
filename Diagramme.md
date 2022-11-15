@@ -1,6 +1,6 @@
 # Prozessdiagramme
 
-BPMN:<br>
+# BPMN:<br>
 Signavio Link:<br>
 [B1: Kfz reservieren](https://academic.signavio.com/p/editor?id=fc558a28a2104acba1b6e33adcb5cf91)<br>
 [B2: Kfz-Mietvertrag abschließen](https://academic.signavio.com/p/editor?id=2540f982c1964b87b8db425ffcdd3782)<br>
@@ -16,7 +16,7 @@ Der Kunde gibt den Mietvertrag bei einem Abgabestationsmitarbeiter ab. Dieser ni
 [B4: Kfz-Miete abrechnen](https://github.com/som-ould/rentalCar/files/8588758/BMPNB4.pdf)<br>
 Der Mietvorgang ist abgeschlossen und die Rechnungsstellung kann beginnen. Zuerst wird die Rechnungsart von der Datenverwaltung abgefragt. Das System erstellt und versendet die Rechnung an den Kunden. Das System wartet den Zahlungseingang ab. Falls er bezahlt, endet der Vorgang. Sollte der Kunde die Rechnung innerhalb der Zahlungsfrist nicht begleichen, wird das Mahnwesen ausgelöst und eine Zahlungserinnerung mit einer Terminsetzung versendet. Falls er bezahlt, endet der Vorgang. Wird in der neuen Zahlungsfrist erneut nicht bezahlt, wird ein Mahnschreiben verfasst, es werden Mahngebühren erhoben und es wird ein gerichtliches Mahnverfahren angedroht. Falls er bezahlt, endet der Vorgang. Wird erneut nicht bezahlt, so wird ein gerichtliches  Mahnverfahren eingeleitet.
 
-**Use Cases:<br>**
+# **Use Cases:<br>**
 Signavio Link:<br>
 [B1: Kfz reservieren](https://academic.signavio.com/p/editor?id=e59671b8ab604bc78ee40c3d013894d8)<br>
 [B2: Kfz-Mietvertrag abschließen](https://academic.signavio.com/p/editor?id=9ad4d77debac4f64a0033c2c1a560be3)<br>
