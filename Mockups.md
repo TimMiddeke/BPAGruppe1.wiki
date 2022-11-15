@@ -1,3 +1,12 @@
-Mockups: <br>
-[B2 Mockup](https://github.com/TimMiddeke/BPAGruppe1/blob/main/dokumente/B2%20Mockup%20Kfz-Mietvertrag%20abschlie%C3%9Fen.pdf) <br>
-[B3 Mockup](https://github.com/TimMiddeke/BPAGruppe1/blob/main/dokumente/B3%20Mockup%20-%20Kfz%20zur%C3%BCcknehmen.pdf])<br>
+# B1 Mockup - Kfz reservieren
+PDF: 
+
+# B2 Mockup - Kfz-Mietvertrag abschließen
+PDF: https://github.com/TimMiddeke/BPAGruppe1/blob/main/dokumente/B2%20Mockup%20Kfz-Mietvertrag%20abschlie%C3%9Fen.pdf
+
+# B3 Mockup - Kfz zurücknehmen
+PDF: https://github.com/TimMiddeke/BPAGruppe1/blob/main/dokumente/B3%20Mockup%20-%20Kfz%20zur%C3%BCcknehmen.pdf
+![B3 Mockup - Kfz zurücknehmen](https://user-images.githubusercontent.com/103067792/201938619-f415c89a-b2e1-4cb9-8c4e-f953bada6150.svg)
+
+# B4 Mockup - Kfz-Miete abrechnen
+PDF: 
