@@ -1,30 +1,5 @@
 # Prozessdiagramme
 
-**Sequenzdiagramm:<br>**
-
-[B2: Kfz-Mietvertrag abschließen](https://user-images.githubusercontent.com/83278402/165818601-15f8cd1d-15e5-47fb-9cc3-2b2e8dafd4ee.jpg) <br>
-
-![](https://user-images.githubusercontent.com/83278402/165818601-15f8cd1d-15e5-47fb-9cc3-2b2e8dafd4ee.jpg)
-
-[B3: KFZ zurücknehmen](https://user-images.githubusercontent.com/82887985/165909058-62c5cc0d-3378-4460-90a1-83cb9f4f6762.jpg)  <br>
-
-![](https://user-images.githubusercontent.com/82887985/165909058-62c5cc0d-3378-4460-90a1-83cb9f4f6762.jpg)
-
-Der Kunde gibt seinen Mietvertrag bei einem Mitarbeiter ab. Der Mitarbeiter lässt sich den Mietvertrag vom System anzeigen und dieses erstellt ein Rücknahmeprotokoll, in dem der Mitarbeiter die nutzungsrelevanten Daten einträgt. Dies kann dann als PDF-Ausdruck erzeugt werden und an den Kunden gegeben werden.
-
-[B4: KFZ-Miete abrechnen](https://user-images.githubusercontent.com/82887985/165902024-456dc11c-4277-4c72-8208-699b2a71374c.jpg)
-
-![](https://user-images.githubusercontent.com/82887985/165902024-456dc11c-4277-4c72-8208-699b2a71374c.jpg)
-
-Der Kunde gibt zuerst an, ob er eine Sammelrechnung möchte, auf der Website an. Diese Information wird für die Rechnungserstellung an das Rechnungssystem  weitergeleitet und gespeichert. Das Rechnungssystem erstellt und versendet die Rechnung an den Kunden. Sollte der Kunde die Rechnung innerhalb der Zahlungsfrist begleichen, erhält er eine Zahlungsbestätigung.
-
-[B4: KFZ-Miete abrechnen mit Mahnwesen](https://user-images.githubusercontent.com/82887985/165911980-5784f7c4-cec0-4b4f-b9aa-f6b505ca95b2.jpg)
-
-![](https://user-images.githubusercontent.com/82887985/165911980-5784f7c4-cec0-4b4f-b9aa-f6b505ca95b2.jpg)
-
-Der Kunde gibt zuerst an, ob er eine Sammelrechnung möchte auf der Website an. Diese Information wird für die Rechnungserstellung an das Rechnungssystem  weitergeleitet und gespeichert. Das Rechnungssystem erstellt und versendet die Rechnung an den Kunden. Sollte der Kunde die Rechnung innerhalb der Zahlungsfrist nicht begleichen, wird eine Zahlungserinnerung mit einer Terminsetzung versendet. Wird in der neuen Zahlungsfrist erneut nicht bezahlt, wird ein Mahnschreiben verfasst, es werden Mahngebühren und Sollzinsen erhoben, die im Programm sollgestellt werden und es wird ein gerichtliches Mahnverfahren angedroht. Wird die Frist erneut nicht eingehalten, so wird ein gerichtliches Mahnverfahren eingeleitet.
-
-# UML-Diagramme
 BPMN:<br>
 Signavio Link:<br>
 [B1: Kfz reservieren](https://academic.signavio.com/p/editor?id=fc558a28a2104acba1b6e33adcb5cf91)<br>
