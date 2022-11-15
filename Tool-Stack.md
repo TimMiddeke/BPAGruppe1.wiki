@@ -1,4 +1,4 @@
-* **Versionsverwaltung**: & Wiki: _GitHub_
+* **Versionsverwaltung & Wiki**: _GitHub_
 * **Aufgabenverwaltung**: _Trello_
 * **Mockups**: _Figma_
 * **Dokumentation**: _Microsoft Office_
