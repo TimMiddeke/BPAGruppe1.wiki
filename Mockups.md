@@ -11,3 +11,5 @@
 ![B3 Mockup - Kfz zurücknehmen](https://user-images.githubusercontent.com/103067792/201938619-f415c89a-b2e1-4cb9-8c4e-f953bada6150.svg)
 
 # B4 Mockup - Kfz-Miete abrechnen
+[PDF Link](https://github.com/TimMiddeke/BPAGruppe1/blob/main/dokumente/B4%20Mockup%20-%20Kfz-Miete%20abrechnen.pdf)
+![B4 Mockup - Kfz-Miete abrechnen](https://user-images.githubusercontent.com/103067792/201945612-b27c3672-cc7e-4350-a4b2-510ab7f916ea.svg)
