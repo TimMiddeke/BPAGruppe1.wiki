@@ -1,6 +1,6 @@
 # B1 Mockup - Kfz reservieren
-[PDF Link](https://github.com/TimMiddeke/BPAGruppe1/blob/main/dokumente/B1%20%20Mockup%20-%20Kfz%20reservieren.pdf)
-![B1 - Kfz reservieren](https://user-images.githubusercontent.com/103067792/201944579-7d823062-6074-4ba1-9192-632d0dc5431f.svg)
+[PDF Link](https://github.com/TimMiddeke/BPAGruppe1/blob/main/dokumente/B1%20Mockup%20-%20Kfz%20reservieren.pdf)
+![B1 - Kfz reservieren](https://user-images.githubusercontent.com/103067792/202290785-3323988a-6e90-4f6a-ba13-4355d449d34a.svg)
 
 # B2 Mockup - Kfz-Mietvertrag abschließen
 [PDF Link](https://github.com/TimMiddeke/BPAGruppe1/blob/main/dokumente/B2%20Mockup%20Kfz-Mietvertrag%20abschlie%C3%9Fen.pdf)
