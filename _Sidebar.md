@@ -17,7 +17,7 @@
 ### [Projektlogbuch](https://docs.google.com/document/d/1Upqa8NqZZFXZ-q-6punXB8DBEdiwn2Rgdz_UuUbIvG0/edit)
 ### [Projektskizze](https://github.com/TimMiddeke/BPAGruppe1/blob/main/dokumente/Projektskizze.pdf)
 ### [Tool-Stack](https://github.com/TimMiddeke/BPAGruppe1/wiki/Tool-Stack)
-### [Prozessdiagramme](https://github.com/TimMiddeke/BPAGruppe1/wiki/Diagramme)
+### [Prozessdiagramme](https://github.com/TimMiddeke/BPAGruppe1/wiki/Prozessdiagramme)
 ### [UML-Diagramme](https://github.com/TimMiddeke/BPAGruppe1/wiki/UML-Diagramme)
 ### [Mockups](https://github.com/TimMiddeke/BPAGruppe1/wiki/Mockups)
 
