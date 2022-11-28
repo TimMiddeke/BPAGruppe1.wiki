@@ -9,7 +9,7 @@
 # Vorgehensmodell
 ### [Scrum-Rollen](https://github.com/TimMiddeke/BPAGruppe1/wiki/Scrum-Rollen)
 ### [Product-Backlog](https://github.com/TimMiddeke/BPAGruppe1/blob/main/dokumente/Product%20Backlog.pdf)
-### [Sprintplanung](https://github.com/TimMiddeke/BPAGruppe1/wiki/Sprints)
+### [Sprints](https://github.com/TimMiddeke/BPAGruppe1/wiki/Sprints)
 
 # Projektdokumentation
 
