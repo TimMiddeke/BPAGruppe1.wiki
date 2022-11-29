@@ -6,10 +6,14 @@
 ### [Trello](https://trello.com/b/aoQn1cLg/bpagruppe1)
 ### [Testdaten](https://github.com/)
 
+***
+
 ## Vorgehensmodell
 ### [Scrum-Rollen](https://github.com/TimMiddeke/BPAGruppe1/wiki/Scrum-Rollen)
 ### [Product-Backlog](https://github.com/TimMiddeke/BPAGruppe1/blob/main/dokumente/Product%20Backlog.pdf)
 ### [Sprints](https://github.com/TimMiddeke/BPAGruppe1/wiki/Sprints)
+
+***
 
 ## Projektdokumentation
 
@@ -20,5 +24,7 @@
 ### [UML-Diagramme](https://github.com/TimMiddeke/BPAGruppe1/wiki/UML-Diagramme)
 ### [Mockups](https://github.com/TimMiddeke/BPAGruppe1/wiki/Mockups)
 
-# Projektpräsentation
+***
+
+## Projektpräsentation
 ### [Präsentation](https://github.com/)
