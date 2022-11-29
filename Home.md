@@ -2,7 +2,7 @@
 
 ***
 
-## [README](https://github.com/TimMiddeke/BPAGruppe1#readme)
+### [README](https://github.com/TimMiddeke/BPAGruppe1#readme)
 
 ***
 
