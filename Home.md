@@ -31,4 +31,4 @@
 ***
 
 ## Projektpräsentation
-### [Präsentation](https://github.com/)
+### [Präsentation](https://docs.google.com/document/d/1qrYujQg_RGhMUnzqXdT7iXN_wvO8jhKzBtMtmNXvLpU/edit?usp=sharing)
