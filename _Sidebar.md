@@ -21,4 +21,4 @@
 ### [Mockups](https://github.com/TimMiddeke/BPAGruppe1/wiki/Mockups)
 
 # Projektpräsentation
-### [Präsentation](https://github.com/)
+### [Präsentation](https://docs.google.com/presentation/d/14apb_ys3THGN1OGUjlzteckjjT1RF4JvQ8bygwbOJgM/edit#slide=id.g1c8105a177d_4_522)
