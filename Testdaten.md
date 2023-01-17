@@ -1,13 +1,19 @@
 # Kfz
-## [Kfz Modelle](https://www.mockaroo.com/672fca10)
-## [Kfz](https://www.mockaroo.com/353cc740)
-## [Kfz Extras](https://www.mockaroo.com/schemas/468980)
+## Kfz Modelle
+* [Schema](https://www.mockaroo.com/672fca10)
+* [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436390/bpa_kfzmodell.csv)
+## Kfz
+* [Schema](https://www.mockaroo.com/353cc740)
+* [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436395/bpa_kfz.csv)
+## Kfz Extras
+* [Schema](https://www.mockaroo.com/schemas/468980)
+* [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436403/bpa_kfzbewertung.csv)
 ## [Kfz Bewertung](https://www.mockaroo.com/d2c717a0)
 
 # Kunden und Mitarbeiter
 ## Firmen
-* [Firmen Schema](https://www.mockaroo.com/9a3f6480)
-* [Firmen.csv](https://github.com/TimMiddeke/BPAGruppe1/files/10436365/bpa_firma.csv)
+* [Schema](https://www.mockaroo.com/9a3f6480)
+* [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436365/bpa_firma.csv)
 ## [Kunden](https://www.mockaroo.com/59e99120)
 ## [Mitarbeiter](https://www.mockaroo.com/f62c45f0)
 
