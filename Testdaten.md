@@ -5,7 +5,7 @@
 ## [Kfz Bewertung](https://www.mockaroo.com/d2c717a0)
 
 # Kunden und Mitarbeiter
-## [Firmen](https://www.mockaroo.com/9a3f6480)
+## [Firmen Schema](https://www.mockaroo.com/9a3f6480) [Firmen.csv](https://github.com/TimMiddeke/BPAGruppe1/files/10436365/bpa_firma.csv)
 ## [Kunden](https://www.mockaroo.com/59e99120)
 ## [Mitarbeiter](https://www.mockaroo.com/f62c45f0)
 
