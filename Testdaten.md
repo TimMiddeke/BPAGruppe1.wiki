@@ -7,15 +7,21 @@
 * [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436395/bpa_kfz.csv)
 ## Kfz Extras
 * [Schema](https://www.mockaroo.com/schemas/468980)
+* [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436418/bpa_kfzextra.csv)
+## Kfz Bewertungen
+* [Schema](https://www.mockaroo.com/d2c717a0)
 * [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436403/bpa_kfzbewertung.csv)
-## [Kfz Bewertung](https://www.mockaroo.com/d2c717a0)
 
 # Kunden und Mitarbeiter
 ## Firmen
 * [Schema](https://www.mockaroo.com/9a3f6480)
 * [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436365/bpa_firma.csv)
-## [Kunden](https://www.mockaroo.com/59e99120)
-## [Mitarbeiter](https://www.mockaroo.com/f62c45f0)
+## Kunden
+* [Schema](https://www.mockaroo.com/59e99120)
+* [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436424/bpa_kontakt.csv)
+## Mitarbeiter
+* [Schema](https://www.mockaroo.com/f62c45f0)
+* [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436431/bpa_kontakt_mitarbeiter.csv)
 
 # Mietstationen
 ## [Mietstationen](https://www.mockaroo.com/42774de0)
