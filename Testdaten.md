@@ -24,12 +24,23 @@
 * [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436431/bpa_kontakt_mitarbeiter.csv)
 
 # Mietstationen
-## [Mietstationen](https://www.mockaroo.com/42774de0)
+## Mietstationen
+* [Schema](https://www.mockaroo.com/42774de0)
+* [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436438/bpa_mietstation.csv)
 
 # Dokumente
-## [Reservierungen](https://www.mockaroo.com/5867f330)
-## [Mietverträge](https://www.mockaroo.com/16dc4ec0)
-## [Rücknahmeprotokoll](https://www.mockaroo.com/25581810)
-## [Rechnungen](https://www.mockaroo.com/3be5cc60)
-## [Rabattcode](https://www.mockaroo.com/81db6e10)
-
+## Reservierungen
+* [Schema](https://www.mockaroo.com/5867f330)
+* [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436455/bpa_reservierung.csv)
+## Mietverträge
+* [Schema](https://www.mockaroo.com/16dc4ec0)
+* [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436466/bpa_mietvertrag.csv)
+## Rücknahmeprotokolle
+* [Schema](https://www.mockaroo.com/25581810)
+* [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436482/bpa_rucknahmeprotokoll.csv)
+## Rechnungen
+* [Schema](https://www.mockaroo.com/3be5cc60)
+* [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436492/bpa_rechnung.csv)
+## Rabattcodes
+* [Schema](https://www.mockaroo.com/81db6e10)
+* [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436499/bpa_rabattcode.csv)
