@@ -1,5 +1,5 @@
 # Kfz
-## Kfz Modelle
+### Kfz Modelle
 * [Schema](https://www.mockaroo.com/672fca10)
 * [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436390/bpa_kfzmodell.csv)
 ## Kfz
