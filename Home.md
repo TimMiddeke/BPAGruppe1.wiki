@@ -31,4 +31,4 @@
 ***
 
 ## Projektpräsentation
-### [Präsentation](https://docs.google.com/document/d/1qrYujQg_RGhMUnzqXdT7iXN_wvO8jhKzBtMtmNXvLpU/edit?usp=sharing)
+### [Präsentation](https://docs.google.com/presentation/d/14apb_ys3THGN1OGUjlzteckjjT1RF4JvQ8bygwbOJgM/edit#slide=id.g1c8105a177d_4_522)
