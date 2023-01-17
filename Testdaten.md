@@ -5,6 +5,9 @@
 ## Kfz
 * [Schema](https://www.mockaroo.com/353cc740)
 * [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436395/bpa_kfz.csv)
+## Kfz Kennzeichen
+* [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436532/kennzeichen.csv)
+
 ## Kfz Extras
 * [Schema](https://www.mockaroo.com/schemas/468980)
 * [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436418/bpa_kfzextra.csv)
@@ -22,6 +25,15 @@
 ## Mitarbeiter
 * [Schema](https://www.mockaroo.com/f62c45f0)
 * [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436431/bpa_kontakt_mitarbeiter.csv)
+## Vornamen
+* [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436544/vornamen.csv)
+## Nachnamen
+*[CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436547/nachnamen.csv)
+## Postleitzahlen
+* [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436550/staedte.csv)
+## Straßen
+* [CSV](https://github.com/TimMiddeke/BPAGruppe1/files/10436551/strassen.csv)
+
 
 # Mietstationen
 ## Mietstationen
